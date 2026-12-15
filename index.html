@@ -14,7 +14,7 @@
     if (m) m.setAttribute("content", t === "dark" ? "#08080b" : "#f5f5f7");
   })();
 </script>
-<meta name="description" content="Portofolio Kevin Saputra — Smile Dev. Developer yang membangun website, marketplace, portal berita, dan platform digital yang dipakai masyarakat nyata." />
+<meta name="description" content="Portofolio Kevin Saputra — Smile Dev. Developer yang membangun website, marketplace, portal berita, platform undangan digital, dan produk digital yang dipakai masyarakat nyata." />
 <link rel="icon" href="data:," />
 <title>Kevin Saputra — Smile Dev | Portofolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -272,6 +272,26 @@
   .mr-card{border-top:2px solid #14532d;padding-top:9px}
   .mr-card b{font-family:var(--serif);font-size:.82rem;line-height:1.35;display:block;color:#16301f}
   .mr-card span{font-size:.62rem;color:#8aa08f;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+  /* Weddingly mock */
+  .mock-wed{background:linear-gradient(180deg,#fbf6ec,#ffffff);color:#3d2f1a;text-align:center}
+  .mw-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px;text-align:left}
+  .mw-logo{font-family:var(--serif);font-weight:700;font-size:1.35rem;color:#3d2f1a}
+  .mw-logo em{font-style:normal;color:#b08a45}
+  .mw-nav{display:flex;align-items:center;gap:14px;font-size:.68rem;font-weight:700;color:#7a6a4f}
+  .mw-nav b{background:#b08a45;color:#fff;border-radius:999px;padding:7px 13px;font-weight:700}
+  .mw-kicker{font-size:.6rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:#b08a45}
+  .mw-title{font-family:var(--serif);font-weight:600;font-size:1.55rem;line-height:1.2;margin:8px auto 16px;max-width:340px;color:#3d2f1a}
+  .mw-card{max-width:330px;margin:0 auto;background:#fffdf8;border:1px solid #e8dcc3;border-radius:16px;padding:20px 18px 18px;box-shadow:0 18px 36px -24px rgba(90,66,20,.45)}
+  .mw-card small{display:block;font-size:.58rem;font-weight:800;letter-spacing:.32em;text-transform:uppercase;color:#b08a45}
+  .mw-card b{display:block;font-family:var(--serif);font-weight:600;font-size:1.65rem;line-height:1.15;margin:8px 0 6px;color:#3d2f1a}
+  .mw-card span{display:block;font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:#8a7a5c}
+  .mw-card i{display:block;width:44px;height:1px;background:#c6a15b;margin:13px auto}
+  .mw-card p{margin:0 0 13px;font-size:.72rem;color:#7a6a4f}
+  .mw-card p strong{color:#3d2f1a}
+  .mw-btn{display:inline-block;background:#b08a45;color:#fff;border-radius:999px;padding:8px 18px;font-size:.72rem;font-weight:700}
+  .mw-chips{display:flex;justify-content:center;flex-wrap:wrap;gap:7px;margin-top:16px}
+  .mw-chips span{font-size:.62rem;font-weight:700;color:#7a6a4f;border:1px solid #e3d3ae;border-radius:999px;padding:5px 10px;background:#fff}
+  @media (max-width:520px){ .mw-nav span{display:none} .mw-title{font-size:1.35rem} }
 
   /* ---------- Keahlian ---------- */
   .skill-row{display:grid;grid-template-columns:90px 1fr 1.2fr;gap:28px;align-items:baseline;
@@ -395,7 +415,7 @@
         <div class="eyebrow">Portofolio · Smile Dev</div>
         <h1>Kevin<br /><em>Saputra</em></h1>
         <p class="hero-role">Founder &amp; Developer — membangun produk web yang dipakai masyarakat nyata.</p>
-        <p class="lead">Di bawah nama <strong>Smile Dev</strong>, saya merancang dan membangun <strong>website, marketplace, portal berita, dan platform digital</strong> — dari konsep, desain, dan kode, sampai live dan dirawat di server produksi.</p>
+        <p class="lead">Di bawah nama <strong>Smile Dev</strong>, saya merancang dan membangun <strong>website, marketplace, portal berita, dan platform undangan digital</strong> — dari konsep, desain, dan kode, sampai live dan dirawat di server produksi.</p>
         <div class="btn-row">
           <a class="btn btn-gold" href="#proyek">Jelajahi Proyek <span aria-hidden="true">→</span></a>
           <a class="btn btn-ghost" href="#tentang">Tentang Saya</a>
@@ -421,7 +441,7 @@
 
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track" id="marqueeTrack">
-      <span>Marketplace Lokal</span><b>✦</b><span>Portal Berita</span><b>✦</b><span>Platform Digital Daerah</span><b>✦</b><span>Pengembangan Web</span><b>✦</b><span>Produk untuk Masyarakat</span><b>✦</b>
+      <span>Marketplace Lokal</span><b>✦</b><span>Portal Berita</span><b>✦</b><span>Undangan Digital</span><b>✦</b><span>Platform Digital Daerah</span><b>✦</b><span>Pengembangan Web</span><b>✦</b><span>Produk untuk Masyarakat</span><b>✦</b>
     </div>
   </div>
 
@@ -429,9 +449,9 @@
   <section style="padding-bottom:0">
     <div class="wrap">
       <div class="stats reveal">
-        <div class="stat"><div class="num" data-count="2">2</div><div class="lbl">Platform digital yang sudah live &amp; dipakai masyarakat</div></div>
+        <div class="stat"><div class="num" data-count="3">3</div><div class="lbl">Platform digital yang sudah live &amp; dipakai masyarakat</div></div>
         <div class="stat"><div class="num"><span data-count="100">100</span>%</div><div class="lbl">Dibangun dari nol — bukan template jadi</div></div>
-        <div class="stat"><div class="num" data-count="4">4</div><div class="lbl">Bidang keahlian: web, marketplace, portal berita, produk daerah</div></div>
+        <div class="stat"><div class="num" data-count="5">5</div><div class="lbl">Bidang keahlian: web, marketplace, portal berita, undangan digital, produk daerah</div></div>
         <div class="stat"><div class="num" data-count="1">1</div><div class="lbl">Developer untuk semua tahap — desain, kode, sampai deployment</div></div>
       </div>
     </div>
@@ -457,11 +477,12 @@
           <div class="signature">Kevin Saputra<small>Smile Dev</small></div>
         </div>
         <div class="about-copy reveal">
-          <p>Saya <strong>Kevin Saputra</strong>, developer di balik <strong>Smile Dev</strong>. Fokus saya adalah membangun produk web yang menyelesaikan masalah nyata — dari jual-beli antarwarga desa, akses berita daerah yang cepat dan tepercaya, sampai website untuk bisnis dan komunitas.</p>
-          <p>Saya menangani <strong>seluruh prosesnya sendiri</strong>: merancang antarmuka, menulis kode, mengelola basis data, memasang ke server produksi, lalu merawat dan mengembangkannya mengikuti kebutuhan pengguna. Marketplace, portal berita, website bisnis, maupun platform khusus — semuanya dibangun sesuai kebutuhan, bukan template jadi.</p>
+          <p>Saya <strong>Kevin Saputra</strong>, developer di balik <strong>Smile Dev</strong>. Fokus saya adalah membangun produk web yang menyelesaikan masalah nyata — dari jual-beli antarwarga desa, akses berita daerah yang cepat dan tepercaya, undangan pernikahan digital dengan alamat atas nama pasangan, sampai website untuk bisnis dan komunitas.</p>
+          <p>Saya menangani <strong>seluruh prosesnya sendiri</strong>: merancang antarmuka, menulis kode, mengelola basis data, memasang ke server produksi, lalu merawat dan mengembangkannya mengikuti kebutuhan pengguna. Marketplace, portal berita, platform undangan digital, website bisnis, maupun platform khusus — semuanya dibangun sesuai kebutuhan, bukan template jadi.</p>
           <div class="roles">
             <div class="role"><b>Marketplace &amp; E-Commerce</b><span>Sistem multi-peran</span></div>
             <div class="role"><b>Portal Berita &amp; CMS</b><span>Media digital</span></div>
+            <div class="role"><b>Undangan Digital</b><span>Platform SaaS</span></div>
             <div class="role"><b>Website &amp; Aplikasi Web</b><span>Sesuai kebutuhan</span></div>
           </div>
         </div>
@@ -564,6 +585,48 @@
           <span class="proj-domain">www.riaupedia.web.id</span>
         </div>
       </article>
+
+      <!-- WEDDINGLY -->
+      <article class="project reveal">
+        <div class="proj-visual">
+          <div class="browser" data-tilt>
+            <div class="browser-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">weddingly.web.id</span></div>
+            <div class="mock mock-wed" aria-hidden="true">
+              <div class="mw-head">
+                <div class="mw-logo">Wedding<em>ly</em></div>
+                <div class="mw-nav"><span>Tema</span><span>Harga</span><span>Masuk</span><b>Buat Undangan</b></div>
+              </div>
+              <div class="mw-kicker">Undangan Pernikahan Digital</div>
+              <div class="mw-title">Undangan elegan, alamat atas nama kalian.</div>
+              <div class="mw-card">
+                <small>The Wedding Of</small>
+                <b>Putra &amp; Putri</b>
+                <span>Sabtu, 20 Juni 2026</span>
+                <i></i>
+                <p>Kepada Bapak/Ibu/Saudara/i<br /><strong>Kevin</strong></p>
+                <span class="mw-btn">Buka Undangan</span>
+              </div>
+              <div class="mw-chips"><span>60 Tema</span><span>12 Kategori</span><span>Musik Pengiring</span><span>RSVP &amp; Ucapan</span></div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="proj-no">03</div>
+          <div class="proj-cat">Platform SaaS · Undangan Digital</div>
+          <h3>Weddingly</h3>
+          <p class="desc">Platform undangan pernikahan digital yang bisa dibuat sendiri oleh pasangan — setiap undangan punya alamat subdomain atas nama mereka, lengkap dengan nama tamu yang tampil di sampul, seperti putra-putri.weddingly.web.id/kevin.</p>
+          <ul class="feat">
+            <li>60 tema dalam 12 kategori <span>— 12 layout yang benar-benar berbeda, dari Elegan dan Floral sampai Islami, Adat, dan Monokrom</span></li>
+            <li>Alamat atas nama pasangan <span>— subdomain sendiri dengan wildcard SSL, nama tiap tamu tampil di sampul</span></li>
+            <li>Dashboard pasangan <span>— isi undangan, unggah foto, pilih tema dan lagu, kelola daftar tamu</span></li>
+            <li>Daftar tamu &amp; teks WhatsApp otomatis <span>— tautan undangan personal siap kirim ke tiap tamu</span></li>
+            <li>Musik, RSVP, ucapan &amp; amplop digital <span>— 9 pilihan lagu pengiring dan konfirmasi kehadiran langsung dari tamu</span></li>
+          </ul>
+          <div class="tags"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">SaaS</span><span class="tag">Wildcard Subdomain</span><span class="tag">Dashboard</span></div>
+          <a class="proj-link" href="https://weddingly.web.id/" target="_blank" rel="noopener">Kunjungi Weddingly <span aria-hidden="true">↗</span></a>
+          <span class="proj-domain">weddingly.web.id</span>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -597,6 +660,11 @@
           <div class="skill-no">— 04</div>
           <h3>Produk Digital Daerah</h3>
           <p>Merancang solusi yang sesuai konteks lokal: bahasa yang akrab, alur yang sederhana, dan fitur yang menjawab kebutuhan masyarakat setempat.</p>
+        </div>
+        <div class="skill-row">
+          <div class="skill-no">— 05</div>
+          <h3>Platform Undangan Digital</h3>
+          <p>Platform SaaS multi-pengguna dengan subdomain per pasangan, katalog tema beranimasi, dashboard pengelolaan, daftar tamu, RSVP, dan pembayaran manual terverifikasi admin.</p>
         </div>
       </div>
     </div>
